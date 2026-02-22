@@ -6,4 +6,4 @@ function NavBar() {
   )
 }
 
-export default NavBarh
+export default NavBar
